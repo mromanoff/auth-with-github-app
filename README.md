@@ -2,8 +2,6 @@
 
 Sign in with GitHub, keep the session in a signed JWT cookie, and protect routes on the server. A small, focused reference for the auth setup most Next.js apps need.
 
-**Live demo:** [auth-with-github-app.vercel.app](https://auth-with-github-app.vercel.app)
-
 ![Next.js](https://img.shields.io/badge/Next.js-16-black) ![React](https://img.shields.io/badge/React-19-61dafb) ![NextAuth.js](https://img.shields.io/badge/NextAuth.js-v5-purple) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8)
 
 ![Sign-in page](docs/screenshot.png)
